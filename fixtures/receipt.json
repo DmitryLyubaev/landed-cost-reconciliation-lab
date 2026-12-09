@@ -1,0 +1,11 @@
+{
+  "receiptId": "RCPT-001",
+  "audPerEur": 1.65,
+  "freightAudCents": 1001,
+  "customsAudCents": 502,
+  "lines": [
+    { "lineNumber": 1, "sku": "TAPE-40", "quantity": 4, "unitEurCents": 1000 },
+    { "lineNumber": 2, "sku": "STRAP-20", "quantity": 2, "unitEurCents": 2000 },
+    { "lineNumber": 3, "sku": "WRAP-10", "quantity": 8, "unitEurCents": 1000 }
+  ]
+}

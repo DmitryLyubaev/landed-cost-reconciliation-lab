@@ -1,0 +1,5 @@
+receipt_id,line_number,sku,quantity,purchase_eur,aud_per_eur,purchase_aud,freight_aud,customs_aud,landed_aud
+RCPT-001,1,TAPE-40,4,40.00,1.65,66.00,2.50,1.26,69.76
+RCPT-001,2,STRAP-20,2,40.00,1.65,66.00,2.50,1.25,69.75
+RCPT-001,3,WRAP-10,8,80.00,1.65,132.00,5.01,2.51,139.52
+RCPT-001,TOTAL,,,160.00,1.65,264.00,10.01,5.02,279.03
